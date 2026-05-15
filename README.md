@@ -1,4 +1,4 @@
-﻿# en3-mobile-wallet
+# en3-mobile-wallet
 
 Public demo mobile wallet for iOS and Android, designed for enterprise wallet infrastructure use cases across EVM-compatible ecosystems.
 

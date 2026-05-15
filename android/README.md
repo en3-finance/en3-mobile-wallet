@@ -1,4 +1,4 @@
-﻿# Android
+# Android
 
 Placeholder directory for the planned Android project.
 

@@ -1,4 +1,4 @@
-﻿# Mobile Security Notes
+# Mobile Security Notes
 
 This repository is for public demo mobile wallet work. It is not production custody infrastructure.
 

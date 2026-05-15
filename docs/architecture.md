@@ -1,4 +1,4 @@
-﻿# Architecture
+# Architecture
 
 The mobile wallet demo is planned as a React Native and TypeScript application that demonstrates wallet interface flows through public, documented boundaries.
 
