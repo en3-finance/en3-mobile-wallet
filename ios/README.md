@@ -1,4 +1,4 @@
-﻿# iOS
+# iOS
 
 Placeholder directory for the planned iOS project.
 

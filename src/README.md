@@ -1,4 +1,4 @@
-﻿# Source
+# Source
 
 Placeholder directory for the planned React Native and TypeScript demo wallet source.
 
