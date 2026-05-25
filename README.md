@@ -1,66 +1,41 @@
-# en3-mobile-wallet
+# En3 Mobile Wallet
 
-Public demo mobile wallet for iOS and Android, designed for enterprise wallet infrastructure use cases across EVM-compatible ecosystems.
+Status: public reference / sandbox artifact. This repository is intended to document and demonstrate the En3 integration surface. Production cryptography, signing orchestration, policy enforcement, risk logic, ledger infrastructure, treasury execution, and customer deployments are private by design.
 
-Status: Early public preview
+## What This Repo Is
 
-## Overview
+`en3-mobile-wallet` is a React Native reference mobile wallet for bank and fintech digital-asset account experiences.
 
-This repository will contain the public demo mobile wallet surface for en3. It is intended for financial institutions evaluating wallet infrastructure interfaces, mobile wallet flows, and network-agnostic EVM integration patterns.
+## Who It Is For
 
-## Planned Stack
+This repo is for product, mobile engineering, and partner diligence teams reviewing mobile wallet flows against En3 sandbox APIs.
 
-The planned stack is:
+## What It Demonstrates
 
-- React Native.
-- TypeScript.
-- EVM-compatible network configuration.
-- Demo wallet flows.
-- Local demo mode.
-- Integration with en3 platform APIs through documented boundaries.
+- Account onboarding.
+- Wallet creation.
+- Deposit.
+- Send stablecoin.
+- Approval and risk state.
+- Transaction history.
+- Support and recovery UX.
 
-No production mobile wallet code has been added yet.
+## Intentionally Out Of Scope
 
-## What This Repository Contains
+This repo does not contain production signing, custody, policy enforcement, risk logic, ledger infrastructure, treasury execution, app-store-ready production code, customer deployments, private endpoints, or production secrets.
 
-- Public demo mobile wallet documentation.
-- iOS and Android placeholder structure.
-- Demo scope notes.
-- Mobile security notes.
-- EVM network support notes.
+## Reference Docs
 
-## What This Repository Does Not Contain
+- [Reference flow](docs/reference-flow.md)
+- [Screens](docs/screens.md)
+- [App skeleton](apps/mobile-wallet/README.md)
 
-- Production MPC.
-- Real custody backend.
-- Compliance engine.
-- Country-specific policy logic.
-- App-store-ready builds.
-- Production customer deployments.
-- Private policies.
-- Production secrets.
+## Related En3 Repositories
 
-## Enterprise Wallet Infrastructure Context
-
-The mobile wallet is one interface in the broader en3 enterprise wallet infrastructure stack. Production custody, policy logic, and release operations are handled by private platform services.
-
-## Public Demo And Integration Boundary
-
-The public demo should use placeholder configuration, local demo mode, and documented platform API boundaries. It should not publish production custody logic or private backend code.
-
-## Security And Custody Boundary
-
-This repository is not production custody infrastructure. Do not add private keys, seed phrases, production credentials, customer data, private policies, or regulated compliance material.
-
-## Roadmap
-
-- Add a React Native project scaffold.
-- Add demo wallet navigation.
-- Add placeholder EVM network selection.
-- Add documented API boundary examples.
-- Add mobile security review checklist.
-
-## Contact
-
-Website: https://en3.finance
-
+- `en3-docs`
+- `en3-api-spec`
+- `en3-wallet-sdk`
+- `en3-admin-console`
+- `en3-reference-bank`
+- `en3-web-wallet`
+- `en3-chain-integrations`
