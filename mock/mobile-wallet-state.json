@@ -1,0 +1,15 @@
+{
+  "userId": "user_001",
+  "walletId": "wallet_001",
+  "onboardingState": "complete",
+  "walletState": "active",
+  "balances": [
+    {
+      "asset": "USDC",
+      "network": "polygon-amoy",
+      "available": "500.00",
+      "pending": "0.00"
+    }
+  ],
+  "latestTransactionStatus": "settled"
+}
