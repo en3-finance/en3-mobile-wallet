@@ -1,0 +1,10 @@
+{
+  "id": "customer_demo_001",
+  "displayName": "Maya Haddad",
+  "customerType": "business",
+  "relationship": "Reference business account",
+  "onboardingState": "complete",
+  "supportTier": "Partner sandbox",
+  "recoveryStatus": "available",
+  "lastVerifiedAt": "2026-05-24"
+}

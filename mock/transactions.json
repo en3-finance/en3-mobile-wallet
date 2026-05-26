@@ -1,0 +1,50 @@
+[
+  {
+    "id": "txn_demo_001",
+    "type": "deposit",
+    "counterparty": "Sandbox deposit address",
+    "asset": "USDC",
+    "amount": "2500.00",
+    "network": "Polygon Amoy",
+    "status": "settled",
+    "riskState": "clear",
+    "createdAt": "2026-05-25T09:20:00Z",
+    "reference": "REF-SBX-1001"
+  },
+  {
+    "id": "txn_demo_002",
+    "type": "send",
+    "counterparty": "Northstar Import Co.",
+    "asset": "USDC",
+    "amount": "750.00",
+    "network": "Polygon Amoy",
+    "status": "pending_approval",
+    "riskState": "review",
+    "createdAt": "2026-05-25T11:45:00Z",
+    "reference": "REF-SBX-1002"
+  },
+  {
+    "id": "txn_demo_003",
+    "type": "simulation",
+    "counterparty": "Treasury sweep preview",
+    "asset": "EURC",
+    "amount": "300.00",
+    "network": "Base Sepolia",
+    "status": "simulated",
+    "riskState": "clear",
+    "createdAt": "2026-05-24T14:05:00Z",
+    "reference": "REF-SBX-1003"
+  },
+  {
+    "id": "txn_demo_004",
+    "type": "send",
+    "counterparty": "Unverified address",
+    "asset": "USDC",
+    "amount": "1800.00",
+    "network": "Polygon Amoy",
+    "status": "blocked",
+    "riskState": "blocked",
+    "createdAt": "2026-05-23T16:30:00Z",
+    "reference": "REF-SBX-1004"
+  }
+]

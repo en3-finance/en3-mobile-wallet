@@ -1,15 +1,64 @@
 {
-  "userId": "user_001",
-  "walletId": "wallet_001",
+  "userId": "customer_demo_001",
+  "walletId": "ref_wallet_001",
   "onboardingState": "complete",
   "walletState": "active",
+  "walletCreation": {
+    "currentStep": "Wallet ready for sandbox payments",
+    "completedSteps": [
+      "Customer profile verified",
+      "Reference wallet requested",
+      "Sandbox deposit address assigned"
+    ],
+    "nextStep": "Review simulated payment controls"
+  },
+  "depositAddress": {
+    "label": "Sandbox deposit address",
+    "value": "0xA11CE00000000000000000000000000000000001",
+    "network": "Polygon Amoy",
+    "referenceOnly": true
+  },
   "balances": [
     {
       "asset": "USDC",
-      "network": "polygon-amoy",
-      "available": "500.00",
+      "network": "Polygon Amoy",
+      "available": "5000.00",
+      "pending": "125.50"
+    },
+    {
+      "asset": "EURC",
+      "network": "Base Sepolia",
+      "available": "1850.00",
       "pending": "0.00"
     }
   ],
-  "latestTransactionStatus": "settled"
+  "limits": {
+    "singlePayment": "2500.00",
+    "dailyRemaining": "4200.00"
+  },
+  "simulationDefaults": {
+    "recipientLabel": "Northstar Import Co.",
+    "recipientAddress": "0xB0B0000000000000000000000000000000000002",
+    "amount": "750.00",
+    "asset": "USDC",
+    "network": "Polygon Amoy",
+    "note": "Invoice 2048 sandbox payment",
+    "estimatedFee": "0.42",
+    "riskState": "review",
+    "approvalState": "pending",
+    "estimatedSettlement": "Under 2 minutes in sandbox preview"
+  },
+  "supportCases": [
+    {
+      "topic": "Payment review",
+      "status": "open",
+      "message": "A support agent can review mock payment status and approval notes."
+    },
+    {
+      "topic": "Account recovery",
+      "status": "available",
+      "message": "Recovery uses bank support verification. No seed phrase or private key is shown."
+    }
+  ],
+  "latestTransactionStatus": "pending_approval"
 }

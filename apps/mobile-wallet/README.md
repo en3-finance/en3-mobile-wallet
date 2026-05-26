@@ -1,13 +1,24 @@
-# Mobile Wallet App Skeleton
+# Mobile Wallet App
 
-This directory is reserved for a lightweight React Native reference wallet. It is intentionally not a production mobile wallet.
+The runnable Expo reference app currently lives at the repository root so the
+public mock data, docs, and validation commands are easy to preview in a fresh
+clone.
 
-Expected modules:
+Run it from the repository root:
 
-- Account onboarding.
-- Wallet creation.
-- Deposit.
-- Send stablecoin.
+```bash
+npm install
+npm run web
+```
+
+Implemented modules:
+
+- Mock customer selection and onboarding state.
+- Account overview and wallet creation status.
+- Stablecoin balances and sandbox deposit address.
+- Mock stablecoin send simulation.
 - Approval and risk state.
 - Transaction history.
 - Support and recovery UX.
+
+This is intentionally not a production mobile wallet.

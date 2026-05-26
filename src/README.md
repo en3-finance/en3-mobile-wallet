@@ -1,6 +1,17 @@
 # Source
 
-Placeholder directory for the planned React Native and TypeScript demo wallet source.
+This directory contains the React Native / Expo TypeScript source for the public
+reference wallet.
 
-This directory should contain demo UI and documented integration boundary code only. Production custody, MPC, compliance, and policy logic belong outside this public repository.
+## Structure
 
+- `components/`: shared mobile UI primitives and account widgets.
+- `data/`: typed mock data loader, status formatting, and local simulation
+  helper.
+- `screens/`: overview, send, activity, and support screens.
+- `theme/`: bank/fintech style tokens.
+- `types/`: wallet, transaction, simulation, and support data types.
+
+All source code is reference-only. Production custody, MPC/TSS, signing,
+compliance decisions, policy enforcement, ledger infrastructure, treasury
+execution, and customer deployments belong outside this public repository.

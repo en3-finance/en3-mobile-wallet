@@ -1,0 +1,27 @@
+{
+  "name": "en3-mobile-wallet",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Public mock Expo reference mobile wallet for En3 bank and fintech account flows.",
+  "main": "index.ts",
+  "scripts": {
+    "start": "expo start",
+    "web": "expo start --web",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "dependencies": {
+    "@expo/metro-runtime": "56.0.12",
+    "expo": "56.0.4",
+    "expo-status-bar": "56.0.4",
+    "lucide-react-native": "1.16.0",
+    "react": "19.2.6",
+    "react-native": "0.85.3",
+    "react-native-svg": "15.15.5",
+    "react-native-web": "0.21.2"
+  },
+  "devDependencies": {
+    "@types/react": "19.2.15",
+    "typescript": "6.0.3"
+  }
+}

@@ -1,10 +1,28 @@
 # Mobile Wallet Reference Flow
 
-1. Customer completes onboarding in the bank or fintech app.
-2. The product backend requests an En3 wallet through the sandbox API.
-3. The mobile app displays wallet status and stablecoin balances.
-4. The deposit flow displays a sandbox address and supported network.
-5. The send flow submits a transaction for simulation.
-6. Policy or risk signals may require approval or review.
-7. Transaction history updates from webhook-driven backend state.
-8. Support and recovery screens provide UX states without exposing custody operations.
+This flow is a public reference journey for bank and fintech digital-asset
+account experiences. All data is synthetic and all wallet, payment, risk,
+approval, and recovery behavior is mock/sandbox only.
+
+## Flow
+
+1. Reviewer opens the Expo app.
+2. Reviewer selects the mock customer from `mock/user.json`.
+3. Account overview displays onboarding state, wallet creation status, stablecoin
+   balances, and a sandbox deposit address from `mock/mobile-wallet-state.json`.
+4. Reviewer opens Send and enters or accepts the default stablecoin payment
+   details.
+5. App runs a local mock simulation and displays estimated fee, settlement,
+   risk state, and approval requirement.
+6. Reviewer shows the approval pending state. No real transaction is created,
+   signed, submitted, screened, or settled.
+7. Reviewer opens Activity to inspect synthetic transaction lifecycle states from
+   `mock/transactions.json`.
+8. Reviewer opens Support to inspect recovery guidance without seed phrases,
+   private keys, signing shares, or custody operations.
+
+## Private Boundary
+
+Production cryptography, signing orchestration, policy enforcement, risk logic,
+ledger infrastructure, treasury execution, reconciliation, sweeping, and customer
+deployments are private by design and are not implemented in this public repo.
