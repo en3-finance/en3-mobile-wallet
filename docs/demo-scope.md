@@ -1,20 +1,19 @@
 # Demo Scope
 
-The mobile wallet repository is a public demo surface.
+The SandBank mobile wallet repository is a public demo surface.
 
 ## In Scope
 
 - Demo wallet screens.
 - Local demo mode.
-- Placeholder EVM network configuration.
-- Documented API boundary examples.
-- Mobile interface patterns for enterprise wallet infrastructure.
+- Static sandbox network metadata.
+- Documented public boundary examples.
+- Mobile interface patterns for bank and fintech wallet accounts.
 
 ## Out Of Scope
 
-- Production custody.
-- Real MPC signing.
-- Compliance decision logic.
+- Real payment execution.
 - Production releases to app stores.
+- Compliance decision logic.
 - Customer-specific deployments.
-
+- Fundraising, corporate activity, certifications, or strategic buyer claims.

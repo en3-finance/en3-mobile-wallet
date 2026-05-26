@@ -1,6 +1,7 @@
 [
   {
     "id": "txn_demo_001",
+    "event": "deposit.address_displayed",
     "type": "deposit",
     "counterparty": "Sandbox deposit address",
     "asset": "USDC",
@@ -9,10 +10,11 @@
     "status": "settled",
     "riskState": "clear",
     "createdAt": "2026-05-25T09:20:00Z",
-    "reference": "REF-SBX-1001"
+    "reference": "SBK-SBX-1001"
   },
   {
     "id": "txn_demo_002",
+    "event": "payment.approval_pending",
     "type": "send",
     "counterparty": "Northstar Import Co.",
     "asset": "USDC",
@@ -21,10 +23,11 @@
     "status": "pending_approval",
     "riskState": "review",
     "createdAt": "2026-05-25T11:45:00Z",
-    "reference": "REF-SBX-1002"
+    "reference": "SBK-SBX-1002"
   },
   {
     "id": "txn_demo_003",
+    "event": "payment.simulated",
     "type": "simulation",
     "counterparty": "Treasury sweep preview",
     "asset": "EURC",
@@ -33,10 +36,11 @@
     "status": "simulated",
     "riskState": "clear",
     "createdAt": "2026-05-24T14:05:00Z",
-    "reference": "REF-SBX-1003"
+    "reference": "SBK-SBX-1003"
   },
   {
     "id": "txn_demo_004",
+    "event": "payment.blocked",
     "type": "send",
     "counterparty": "Unverified address",
     "asset": "USDC",
@@ -45,6 +49,6 @@
     "status": "blocked",
     "riskState": "blocked",
     "createdAt": "2026-05-23T16:30:00Z",
-    "reference": "REF-SBX-1004"
+    "reference": "SBK-SBX-1004"
   }
 ]

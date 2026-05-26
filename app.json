@@ -1,7 +1,7 @@
 {
   "expo": {
-    "name": "En3 Reference Wallet",
-    "slug": "en3-mobile-wallet",
+    "name": "SandBank Wallet Preview",
+    "slug": "sandbank-wallet-preview",
     "version": "0.1.0",
     "orientation": "portrait",
     "userInterfaceStyle": "light",

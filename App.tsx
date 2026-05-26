@@ -45,8 +45,10 @@ export default function App() {
         <View style={styles.container}>
           <View style={styles.header}>
             <View>
-              <Text style={styles.brand}>En3 Reference Wallet</Text>
-              <Text style={styles.subtitle}>Bank-grade wallet experience, mock data only</Text>
+              <Text style={styles.brand}>SandBank Wallet Preview</Text>
+              <Text style={styles.subtitle}>
+                Public mobile UX preview with synthetic SandBank data only
+              </Text>
             </View>
             <Badge label="Sandbox reference" tone="info" />
           </View>
@@ -59,7 +61,8 @@ export default function App() {
               <Text style={styles.selectorTitle}>Select mock customer</Text>
               <Text style={styles.selectorText}>
                 Continue as {mockCustomer.displayName} to preview account, wallet, payment,
-                activity, and support states. No real funds or custody are used.
+                activity, and support states. No real funds, live endpoints, signing material,
+                or production systems are used.
               </Text>
               <Pressable style={styles.primaryButton} onPress={() => setCustomerSelected(true)}>
                 <UserCheck color={theme.colors.white} size={20} strokeWidth={2.5} />

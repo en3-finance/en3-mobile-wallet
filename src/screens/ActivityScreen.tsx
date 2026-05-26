@@ -2,7 +2,13 @@ import { ArrowDownLeft, ArrowUpRight, ClipboardList } from "lucide-react-native"
 import { StyleSheet, Text, View } from "react-native";
 import { Badge } from "../components/Badge";
 import { Section } from "../components/Section";
-import { riskLabel, toneForRisk, toneForTransaction, transactionStatusLabel } from "../data/status";
+import {
+  eventLabel,
+  riskLabel,
+  toneForRisk,
+  toneForTransaction,
+  transactionStatusLabel
+} from "../data/status";
 import { theme } from "../theme/theme";
 import type { Transaction } from "../types/wallet";
 
@@ -17,7 +23,7 @@ export function ActivityScreen({ transactions }: ActivityScreenProps) {
         <View style={styles.notice}>
           <ClipboardList color={theme.colors.teal} size={20} strokeWidth={2.4} />
           <Text style={styles.noticeText}>
-            Activity is populated from mock data and mirrors webhook-style lifecycle states.
+            Activity is populated from mock data and mirrors shared public lifecycle events.
           </Text>
         </View>
         <View style={styles.list}>
@@ -40,6 +46,7 @@ export function ActivityScreen({ transactions }: ActivityScreenProps) {
                     {transaction.network} - {transaction.reference}
                   </Text>
                   <View style={styles.badges}>
+                    <Badge label={eventLabel(transaction.event)} tone="neutral" />
                     <Badge label={transactionStatusLabel(transaction.status)} tone={toneForTransaction(transaction.status)} />
                     <Badge label={riskLabel(transaction.riskState)} tone={toneForRisk(transaction.riskState)} />
                   </View>

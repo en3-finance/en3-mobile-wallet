@@ -1,16 +1,16 @@
 # Mobile Security Notes
 
-This repository is for public demo mobile wallet work. It is not production custody infrastructure.
+This repository is for public demo mobile wallet work.
 
 ## Demo Rules
 
-- Do not store seed phrases in the demo.
-- Do not include production private keys.
+- Do not include signing material.
 - Do not include production API credentials.
 - Do not include customer data.
-- Keep platform API settings as placeholders unless a safe public demo endpoint is explicitly approved later.
+- Keep platform API settings as placeholders unless a safe public demo endpoint
+  is explicitly approved later.
 
-## Production Boundary
+## Public Boundary
 
-Production mobile wallet security, key management, release controls, and policy workflows are handled through the private en3 platform process.
-
+Production mobile wallet security, account recovery, release controls, and
+policy workflows are handled outside this public preview.

@@ -33,10 +33,27 @@ test("transaction history uses known mock lifecycle states", () => {
     "failed",
     "blocked"
   ]);
+  const events = new Set([
+    "customer.selected",
+    "account.onboarding_completed",
+    "wallet.created",
+    "deposit.address_displayed",
+    "payment.simulated",
+    "payment.approval_pending",
+    "payment.blocked",
+    "support.recovery_available"
+  ]);
+  const forbiddenEvents = new Set([
+    ["audit", "event_recorded"].join("."),
+    ["ledger", "entry_created"].join("."),
+    ["reconciliation", "entry_created"].join(".")
+  ]);
 
   assert.ok(transactions.length >= 3);
   for (const transaction of transactions) {
     assert.ok(statuses.has(transaction.status), transaction.status);
-    assert.match(transaction.reference, /^REF-SBX-/);
+    assert.ok(events.has(transaction.event), transaction.event);
+    assert.equal(forbiddenEvents.has(transaction.event), false, transaction.event);
+    assert.match(transaction.reference, /^SBK-SBX-/);
   }
 });

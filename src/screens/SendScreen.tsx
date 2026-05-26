@@ -41,7 +41,7 @@ export function SendScreen({ wallet }: SendScreenProps) {
         <View style={styles.mockNotice}>
           <AlertTriangle color={theme.colors.amber} size={20} strokeWidth={2.4} />
           <Text style={styles.mockText}>
-            This form only simulates a payment. It never signs or submits a real transaction.
+            This form only simulates a payment. It never submits a real transaction.
           </Text>
         </View>
 
@@ -134,7 +134,7 @@ export function SendScreen({ wallet }: SendScreenProps) {
           <Badge label="No real funds moved" tone="warning" />
           <Text style={styles.pendingText}>
             The payment is shown as pending approval so reviewers can inspect the account
-            experience. Production policy enforcement and signing are private En3 systems.
+            experience. Operational review rules are outside this public SandBank preview.
           </Text>
         </Section>
       ) : null}

@@ -4,12 +4,12 @@
 
 - Add React Native and TypeScript scaffold.
 - Add local demo mode.
-- Add placeholder EVM network configuration.
-- Add documented platform API boundary examples.
+- Add static sandbox network labels.
+- Add documented public boundary examples.
+- Add shared canonical status and event names.
 
 ## Later
 
-- Add demo transaction review flows.
+- Add visual smoke tests for Expo web preview.
 - Add mobile security checklist automation.
-- Add integration examples aligned with en3-docs.
-
+- Add public mock adapter examples only after safe contracts exist.

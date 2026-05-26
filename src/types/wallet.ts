@@ -8,6 +8,15 @@ export type TransactionStatus =
   | "simulated"
   | "failed"
   | "blocked";
+export type WalletEvent =
+  | "customer.selected"
+  | "account.onboarding_completed"
+  | "wallet.created"
+  | "deposit.address_displayed"
+  | "payment.simulated"
+  | "payment.approval_pending"
+  | "payment.blocked"
+  | "support.recovery_available";
 
 export interface MockCustomer {
   id: string;
@@ -78,6 +87,7 @@ export interface WalletAccount {
 
 export interface Transaction {
   id: string;
+  event: WalletEvent;
   type: "deposit" | "send" | "simulation";
   counterparty: string;
   asset: string;

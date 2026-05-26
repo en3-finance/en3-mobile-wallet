@@ -22,7 +22,7 @@ export function SupportScreen({ customer, wallet }: SupportScreenProps) {
           <View style={styles.heroText}>
             <Text style={styles.title}>Bank support workflow</Text>
             <Text style={styles.text}>
-              Reference support states are shown without exposing custody operations.
+              Reference support states are shown without exposing production operations.
             </Text>
           </View>
         </View>
@@ -30,11 +30,12 @@ export function SupportScreen({ customer, wallet }: SupportScreenProps) {
         <InfoRow label="Recovery status" value={customer.recoveryStatus.replace("_", " ")} />
       </Section>
 
-      <Section title="Recovery" eyebrow="No seed phrases">
+      <Section title="Recovery" eyebrow="Support workflow">
         <View style={styles.warning}>
           <KeyRound color={theme.colors.red} size={20} strokeWidth={2.4} />
           <Text style={styles.warningText}>
-            This public app never shows seed phrases, private keys, signing shares, or custody internals.
+            This public app never shows recovery secrets, signing material, or production
+            account operations.
           </Text>
         </View>
         <View style={styles.caseList}>

@@ -28,7 +28,7 @@ export function OverviewScreen({ customer, wallet }: OverviewScreenProps) {
         </View>
         <View style={styles.badges}>
           <Badge label="Onboarding complete" tone="success" />
-          <Badge label="Reference-only data" tone="info" />
+          <Badge label="Public mock data" tone="info" />
         </View>
         <InfoRow label="Support tier" value={customer.supportTier} />
         <InfoRow label="Last mock verification" value={customer.lastVerifiedAt} />
@@ -50,7 +50,7 @@ export function OverviewScreen({ customer, wallet }: OverviewScreenProps) {
         <View style={styles.notice}>
           <ShieldCheck color={theme.colors.teal} size={20} strokeWidth={2.4} />
           <Text style={styles.noticeText}>
-            This address is synthetic and shown only for public reference flows.
+            This address is synthetic and shown only for the public SandBank preview.
           </Text>
         </View>
         <InfoRow label="Network" value={wallet.depositAddress.network} />

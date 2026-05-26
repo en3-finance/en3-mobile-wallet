@@ -1,4 +1,10 @@
-import type { ApprovalState, RiskState, TransactionStatus, WalletState } from "../types/wallet";
+import type {
+  ApprovalState,
+  RiskState,
+  TransactionStatus,
+  WalletEvent,
+  WalletState
+} from "../types/wallet";
 
 export type Tone = "neutral" | "success" | "warning" | "danger" | "info";
 
@@ -31,6 +37,29 @@ export const transactionStatusLabel = (status: TransactionStatus): string => {
       return "Blocked";
     default:
       return "Needs review";
+  }
+};
+
+export const eventLabel = (event: WalletEvent): string => {
+  switch (event) {
+    case "customer.selected":
+      return "Customer selected";
+    case "account.onboarding_completed":
+      return "Onboarding completed";
+    case "wallet.created":
+      return "Wallet created";
+    case "deposit.address_displayed":
+      return "Deposit address displayed";
+    case "payment.simulated":
+      return "Payment simulated";
+    case "payment.approval_pending":
+      return "Payment approval pending";
+    case "payment.blocked":
+      return "Payment blocked";
+    case "support.recovery_available":
+      return "Recovery support available";
+    default:
+      return "Reference event";
   }
 };
 

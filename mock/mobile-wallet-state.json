@@ -57,7 +57,7 @@
     {
       "topic": "Account recovery",
       "status": "available",
-      "message": "Recovery uses bank support verification. No seed phrase or private key is shown."
+      "message": "Recovery uses bank support verification. No recovery secret or signing material is shown."
     }
   ],
   "latestTransactionStatus": "pending_approval"

@@ -2,7 +2,7 @@
   "name": "en3-mobile-wallet",
   "version": "0.1.0",
   "private": true,
-  "description": "Public mock Expo reference mobile wallet for En3 bank and fintech account flows.",
+  "description": "Public mock Expo mobile wallet preview for SandBank bank and fintech account flows.",
   "main": "index.ts",
   "scripts": {
     "start": "expo start",
