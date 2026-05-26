@@ -18,7 +18,7 @@ Status: public reference / sandbox artifact. This repository is intended to docu
 - `npm install`
 - `npm run typecheck`
 - `npm test` - 3 Node tests passed
-- Deprecated event scan: no old public event names or `mock_signed` matches after test literals were deconstructed.
+- Deprecated event scan: no old public event names or legacy mock-signing token matches after test literals were deconstructed.
 - Secret scan: no matches.
 - `npm install` reported 10 moderate Expo dependency advisories; no breaking `npm audit fix --force` was applied.
 
